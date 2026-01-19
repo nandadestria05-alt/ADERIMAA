@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Untuk Kamu</title>
+</head>
+<body>
+    <h1>Hai 🤍</h1>
+    <p>
+        Terima kasih sudah menjadi bagian penting dalam hariku.
+        Semoga hari ini dan seterusnya selalu berjalan baik.
+    </p>
+</body>
+</html>
